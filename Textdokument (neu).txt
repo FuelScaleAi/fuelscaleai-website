@@ -1,0 +1,192 @@
+import React from "react";
+
+// FuelScaleAI - Single-file React landing page component
+// Usage: drop this into a Vite / Create React App / Next.js page.
+// Styling uses Tailwind CSS utility classes. If you don't have Tailwind,
+// you can include it or replace classes with your own CSS.
+
+export default function FuelScaleAI() {
+  return (
+    <div className="min-h-screen bg-white text-gray-900 antialiased">
+      <header className="bg-gradient-to-r from-white via-slate-50 to-white shadow-sm">
+        <div className="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+          <a href="#" className="flex items-center gap-4">
+            {/* Inline rocket logo with centered text */}
+            <svg width="56" height="56" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="shrink-0">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                  <stop offset="0" stopColor="#1677FF" />
+                  <stop offset="1" stopColor="#0A3D91" />
+                </linearGradient>
+              </defs>
+              <rect width="64" height="64" rx="12" fill="#0F1724" />
+              <g transform="translate(8,10)">
+                <path d="M24 0c-4 0-12 4-12 12s8 12 12 12 12-4 12-12S28 0 24 0z" fill="url(#g1)" opacity="0.95"/>
+                <path d="M16 20s-6 4-8 9c6 0 16 0 24-6-4-4-8-3-16-3z" fill="#0A2540" />
+                {/* rocket body */}
+                <g transform="translate(4,2)">
+                  <path d="M12 2 L20 14 L12 26 L4 14 Z" fill="#ffffff" opacity="0.08" />
+                  <rect x="5" y="5" width="14" height="12" rx="4" fill="white" />
+                  {/* Text inside rocket */}
+                  <foreignObject x="5" y="7" width="14" height="12">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style={{fontFamily:'Inter, system-ui, Arial', fontSize:'6px', fontWeight:700, display:'flex', alignItems:'center', justifyContent:'center', color:'#0A2540'}}>
+                      FuelScaleAI
+                    </div>
+                  </foreignObject>
+                </g>
+              </g>
+            </svg>
+            <span className="text-xl font-bold tracking-tight">FuelScaleAI</span>
+          </a>
+
+          <nav className="hidden md:flex items-center gap-6 text-sm text-slate-600">
+            <a href="#services" className="hover:text-slate-900">Services</a>
+            <a href="#packages" className="hover:text-slate-900">Packages</a>
+            <a href="#contact" className="hover:text-slate-900">Contact</a>
+            <a href="#" className="ml-2 inline-block bg-gradient-to-r from-blue-600 to-blue-400 text-white px-4 py-2 rounded-lg shadow">Get Audit</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        {/* Hero */}
+        <section className="max-w-6xl mx-auto px-6 py-16 md:py-28 flex flex-col md:flex-row items-center gap-12">
+          <div className="flex-1">
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">We fuel your growth with intelligent automation.</h1>
+            <p className="mt-6 text-lg text-slate-600">FuelScaleAI builds AI-driven workflows, chatbots and micro-tools that automate marketing, sales and support — so you scale faster without growing headcount.</p>
+
+            <div className="mt-8 flex gap-4">
+              <a href="#contact" className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold shadow">Get a free AI audit</a>
+              <a href="#packages" className="inline-block border border-slate-200 px-6 py-3 rounded-lg text-slate-700">View pricing</a>
+            </div>
+
+            <ul className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <li className="p-4 bg-slate-50 rounded-lg shadow-sm">
+                <strong>24h Deployment</strong>
+                <div className="text-sm text-slate-500">Prototypes & funnels in one day</div>
+              </li>
+              <li className="p-4 bg-slate-50 rounded-lg shadow-sm">
+                <strong>AI-first</strong>
+                <div className="text-sm text-slate-500">Agents that remove manual work</div>
+              </li>
+              <li className="p-4 bg-slate-50 rounded-lg shadow-sm">
+                <strong>Recurring Revenue</strong>
+                <div className="text-sm text-slate-500">Subscription services for steady growth</div>
+              </li>
+            </ul>
+          </div>
+
+          <div className="flex-1 bg-gradient-to-br from-white to-slate-50 p-8 rounded-2xl shadow-lg">
+            <div className="w-full h-64 bg-gradient-to-tr from-blue-50 to-white rounded-lg flex items-center justify-center">
+              {/* Illustration placeholder */}
+              <svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="lg2" x1="0" x2="1">
+                    <stop offset="0" stopColor="#E6F0FF" />
+                    <stop offset="1" stopColor="#F8FAFF" />
+                  </linearGradient>
+                </defs>
+                <rect width="220" height="220" rx="24" fill="url(#lg2)" />
+                <g transform="translate(40,30)">
+                  <path d="M50 0 L90 60 L50 120 L10 60 Z" fill="#1677FF" opacity="0.95" />
+                  <circle cx="46" cy="60" r="18" fill="#ffffff" />
+                </g>
+              </svg>
+            </div>
+            <div className="mt-6">
+              <h3 className="text-xl font-bold">Featured service</h3>
+              <p className="text-slate-600 mt-2">End-to-end automation bundle: landing page, chatbot, email funnel & 30 social posts per month.</p>
+              <div className="mt-4">
+                <span className="text-2xl font-extrabold">€399</span>
+                <span className="text-sm text-slate-500"> / month</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Services */}
+        <section id="services" className="max-w-6xl mx-auto px-6 py-12">
+          <h2 className="text-2xl font-bold">What we build</h2>
+          <div className="mt-6 grid md:grid-cols-3 gap-6">
+            <div className="p-6 border rounded-lg">
+              <h4 className="font-semibold">AI Workflows</h4>
+              <p className="text-sm text-slate-600 mt-2">Automated lead qualification, handoffs to sales and CRM syncing.</p>
+            </div>
+            <div className="p-6 border rounded-lg">
+              <h4 className="font-semibold">Chatbots & Support</h4>
+              <p className="text-sm text-slate-600 mt-2">24/7 support powered by knowledge-base and LLMs.</p>
+            </div>
+            <div className="p-6 border rounded-lg">
+              <h4 className="font-semibold">Content Automation</h4>
+              <p className="text-sm text-slate-600 mt-2">Social posts, captions and short-form video scripts generated monthly.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* Packages */}
+        <section id="packages" className="max-w-6xl mx-auto px-6 py-12">
+          <h2 className="text-2xl font-bold">Pricing</h2>
+          <div className="mt-6 grid md:grid-cols-3 gap-6">
+            <div className="p-6 bg-white border rounded-xl shadow-sm">
+              <h3 className="text-lg font-bold">Basic</h3>
+              <div className="mt-4 text-3xl font-extrabold">€149<span className="text-base font-normal">/mo</span></div>
+              <ul className="mt-4 text-sm text-slate-600 space-y-2">
+                <li>10 social posts / mo</li>
+                <li>Basic workflow</li>
+                <li>Email support</li>
+              </ul>
+              <a href="#contact" className="mt-6 inline-block bg-slate-50 border border-slate-200 px-4 py-2 rounded-lg">Choose</a>
+            </div>
+            <div className="p-6 bg-gradient-to-tr from-blue-600 to-blue-400 text-white rounded-xl shadow-lg">
+              <h3 className="text-lg font-bold">Pro</h3>
+              <div className="mt-4 text-3xl font-extrabold">€399<span className="text-base font-normal">/mo</span></div>
+              <ul className="mt-4 text-sm space-y-2">
+                <li>30 social posts / mo</li>
+                <li>Chatbot + Funnel</li>
+                <li>Priority support</li>
+              </ul>
+              <a href="#contact" className="mt-6 inline-block bg-white text-blue-600 px-4 py-2 rounded-lg font-semibold">Choose</a>
+            </div>
+            <div className="p-6 border rounded-xl">
+              <h3 className="text-lg font-bold">Premium</h3>
+              <div className="mt-4 text-3xl font-extrabold">€999<span className="text-base font-normal">/mo</span></div>
+              <ul className="mt-4 text-sm text-slate-600 space-y-2">
+                <li>Custom automation</li>
+                <li>Micro-tools + Integrations</li>
+                <li>Dedicated account manager</li>
+              </ul>
+              <a href="#contact" className="mt-6 inline-block bg-slate-50 border border-slate-200 px-4 py-2 rounded-lg">Choose</a>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA */}
+        <section id="contact" className="max-w-6xl mx-auto px-6 py-12 bg-gradient-to-r from-blue-50 to-white rounded-xl mt-8">
+          <div className="flex flex-col md:flex-row items-center gap-6">
+            <div className="flex-1">
+              <h3 className="text-2xl font-bold">Ready to fuel growth?</h3>
+              <p className="text-slate-600 mt-2">Book a free AI audit and we'll map a 24h rollout for your first automation.</p>
+            </div>
+            <div className="flex-1">
+              <form className="flex flex-col sm:flex-row gap-3 items-center">
+                <input type="email" placeholder="Your email" className="px-4 py-3 rounded-lg border w-full sm:w-auto" />
+                <button className="bg-blue-600 text-white px-6 py-3 rounded-lg">Book audit</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        {/* Footer */}
+        <footer className="max-w-6xl mx-auto px-6 py-8 text-sm text-slate-500">
+          <div className="flex flex-col md:flex-row items-center justify-between">
+            <div>© {new Date().getFullYear()} FuelScaleAI — We fuel your growth with intelligent automation.</div>
+            <div className="flex gap-4 mt-4 md:mt-0">
+              <a href="#" className="hover:text-slate-700">Impressum</a>
+              <a href="#" className="hover:text-slate-700">Privacy</a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  );
+}
